@@ -17,7 +17,10 @@
     "check": "biome check .",
     "format": "biome format --write .",
     "lint": "biome lint --write .",
-    "fix": "biome check --write ."
+    "fix": "biome check --write .",
+    "load-test": "node tests/load-test.js",
+    "profile": "node --cpu-prof --cpu-prof-dir=reports/cpu-profiles tests/load-test.js",
+    "load-test:seed-db": "node tests/load-test.js --database=server/db/json-tool.sqlite --seed-real-db"
   },
   "devDependencies": {
     "@biomejs/biome": "2.3.0",
